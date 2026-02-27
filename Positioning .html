@@ -1,0 +1,123 @@
+<!DOCTYPE html>
+
+<html>
+
+<head>
+
+    <title>Positioning in CSS</title>
+<style>
+body {
+
+font-family: Arial, sans-serif;
+
+margin: 0;
+
+padding: 0;
+
+display: flex;
+
+}
+/*Sidebar styling*/
+.sidebar{
+    position: fixed;
+    width: 200px;
+    height: 100vh;
+    background-color: #333;
+    color: white;
+    padding: 20px;
+    box-sizing: border-box;
+}
+.sidebar h2{
+    color: #f0f0f0; 
+}
+.sidebar ul{
+    list-style: none;
+    padding: 0;
+}
+.sidebar ul li{
+    margin: 15px 0;
+}
+/*Article Section stylling*/
+.article{
+    margin-left: 260px;
+/*Space for the fixed sidebar*/
+padding: 20px;
+width: calc(100%-260px);
+background-color: #f9f9f9;
+}
+.article h1{
+    color:#333;
+}
+.image-gallery{
+    display:grid;
+    grid-template-columns:repeat(4,1fr);
+    gap:10px;
+    margin-top:20px;
+}
+.image-gallery img{
+width: 100%;
+height: auto;
+border: 2px solid #ddd;
+border-radius:5px ;
+}
+.img-gallery img:hover{
+opacity: 0.5;
+}
+#img1{
+    width: 200px;
+    height: 200px;
+}
+</style>
+</head>
+
+<body>
+<!--Sidebar Section-->
+<div class="sidebar">
+    <h2>Sidebar Menu</h2>
+    <ul>
+        <li>
+            <a href="https://www.codingal.com/courses/scratch-programming/" style="color: white; text-decoration: none;">Home</a>
+        </li>
+        <li>
+            <a href="#"
+                style="color: white; text-decoration: none;">About</a>
+        </li>
+        <li>
+            <a href="#"
+                style="color: white; text-decoration: none;">Contact</a>
+        </li>
+        <li>
+            <a href="#"
+                style="color: white; text-decoration: none;">Service</a>
+        </li>
+        
+    </ul>
+</div>
+<div class="article">
+
+    <h1>Article Title</h1>
+
+    <p>This is the main content of the article section. Here, you can include text, images, and other multimedia
+
+        elements as part of your content layout.</p>
+
+    <!-- Image Gallery Section -->
+
+    <div class="image-gallery">
+
+        <img src="https://storage.googleapis.com/jpn-new-wp/uploads/2021/08/f4526278-image_tokyo.jpg" alt="Image 1"
+            id="img1">
+
+        <img src="https://storage.googleapis.com/jpn-new-wp/uploads/2021/08/f4526278-image_tokyo.jpg" alt="Image 1"
+            id="img1">
+
+        <img src="https://storage.googleapis.com/jpn-new-wp/uploads/2021/08/f4526278-image_tokyo.jpg" alt="Image 1"
+            id="img1">
+
+        <img src="https://storage.googleapis.com/jpn-new-wp/uploads/2021/08/f4526278-image_tokyo.jpg" alt="Image 1"
+            id="img1">
+
+    </div>
+</body>
+
+</html>
